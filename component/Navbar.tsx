@@ -72,7 +72,7 @@ export default function Sidebar() {
       <aside className="w-64 min-h-screen bg-indigo-950 flex flex-col z-20  h-screen sticky top-0 left-0">
         {/* Logo */}
         <div className="border-b border-indigo-800 px-8  flex items-center">
-          <Image src={Logo} alt="logo" width={80} height={80} />
+          <Image src={Logo} alt="logo" width={80} height={80} loading="eager" />
           <h1 className="text-2xl font-bold text-white">
             Nusa<span className="text-emerald-400">Chain</span>
           </h1>

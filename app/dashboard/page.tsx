@@ -1,3 +1,8 @@
+import ColdChainChart from "@/component/chart/ColdChainChart";
+import DemandForecastChart from "@/component/chart/DemandForecastChart";
+import ExpiryRiskChart from "@/component/chart/ExpiryRiskChart";
+import InventoryTrendChart from "@/component/chart/InventoryTrendChart";
+import ShipmentStatusChart from "@/component/chart/ShipmentStatusChart";
 import {
   FiDownload,
   FiFilter,
@@ -312,15 +317,15 @@ export default function Dashboard() {
           <p className="text-slate-500">
             total units in stock vs reorder threshold
           </p>
-          <div className="ring-1 ring-slate-300 rounded-xl h-80 text-center content-center text-2xl font-medium mt-5">
-            <p>Ini statistik</p>
+          <div className="ring-1 ring-slate-300 rounded-lg p-2 h-80  mt-5">
+            <InventoryTrendChart />
           </div>
         </div>
         <div className="bg-white rounded-xl shadow shadow-slate-300 px-4 py-2">
           <p className="text-2xl font-medium">Expiry risk</p>
           <p className="text-slate-500">Batches by time-to-expiry</p>
           <div className="ring-1 ring-slate-300 rounded-xl h-80 text-center content-center text-2xl font-medium mt-5">
-            <p>Ini statistik</p>
+            <ExpiryRiskChart />
           </div>
         </div>
       </div>
@@ -329,21 +334,21 @@ export default function Dashboard() {
           <p className="text-xl font-medium">Cold chain temperature (24h)</p>
           <p className="text-slate-500">Anomaly at 18:00 in Reveer #14</p>
           <div className="ring-1 ring-slate-300 rounded-xl h-80 text-center content-center text-2xl font-medium mt-5">
-            <p>Ini statistik</p>
+            <ColdChainChart />
           </div>
         </div>
         <div className="bg-white rounded-xl shadow shadow-slate-300 px-4 py-2">
           <p className="text-2xl font-medium">Demand forecast</p>
           <p className="text-slate-500">Actual vs AI projection (12weeks)</p>
           <div className="ring-1 ring-slate-300 rounded-xl h-80 text-center content-center text-2xl font-medium mt-5">
-            <p>Ini statistik</p>
+            <DemandForecastChart />
           </div>
         </div>
         <div className="bg-white rounded-xl shadow shadow-slate-300 px-4 py-2">
           <p className="text-2xl font-medium">Shipment status</p>
           <p className="text-slate-500">Last 30 days</p>
           <div className="ring-1 ring-slate-300 rounded-xl h-80 text-center content-center text-2xl font-medium mt-5">
-            <p>Ini statistik</p>
+            <ShipmentStatusChart />
           </div>
         </div>
       </div>

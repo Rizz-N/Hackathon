@@ -1,3 +1,4 @@
+import ColdChainChart from "@/component/chart/ColdChainChart";
 import { FaPowerOff, FaThermometerEmpty } from "react-icons/fa";
 import { LuSettings2 } from "react-icons/lu";
 import { WiHumidity } from "react-icons/wi";
@@ -179,8 +180,10 @@ export default function ColdChain() {
           </div>
         </div>
         {/* chart */}
-        <div className="ring-1 ring-slate-300 rounded-xl mt-5 h-80 text-center content-center text-2xl font-medium">
-          <p>Ini statistik</p>
+        <div className="ring-1 ring-slate-300 rounded-xl h-80 text-center content-center text-2xl font-medium mt-5">
+          <div>
+            <ColdChainChart />
+          </div>
         </div>
       </div>
     </>
